@@ -1,0 +1,187 @@
+{
+  "title": "Jewelry Master — The Crown of Forgotten Stars",
+  "version": "1.0",
+  "status": "Gate 1-3/5 complete at design level; Gate 4 and Gate 6 HOLD",
+  "preset": "Standard",
+  "experience": {
+    "player_fantasy": "You are the one jeweller in Aurelia who still listens to what a broken piece is trying to remember — and your hands can set its stars back into place.",
+    "player_promise": "Every gemstone holds a secret. Every creation tells a story. Restore broken heirlooms through Star-Setting and bring the stars back to a city that is slowly forgetting itself.",
+    "core_action": "On a velvet workbench, seat loose gemstones by cut, turn them to their prongs, fuse twin halves, and thread legal Story Rule emotion pairs from the clasp through every socket until the piece wakes.",
+    "core_rule": "A gem fits a socket only when cut matches (and half matches in a twin socket); it locks only when notch equals prong; adjacent locked gems may be threaded only when their emotions form an allowed Story Rule pair; threads cannot cross cracked grooves; the piece wakes iff every socket is ready (locked or fused) and every socket is connected to the clasp.",
+    "core_loop": "Read piece/Story Rule/tray -> plan legal web -> seat/turn/fuse -> thread legal pairs -> piece wakes -> memory reveal -> Atlas page + Stardust (and Crown Gem/letter at crown commissions) -> next decision or clean stop.",
+    "win_condition": "All sockets ready and connected to clasp (Wake). Game: 24 commissions completed, 7 Crown Gems recovered, one of three endings chosen at Final Choice.",
+    "fail_condition": "None by design (ASM-007); untimed, no move limit, unlimited free hints, free Undo/Lift/Reset; invalid actions are softly refused with no cost.",
+    "session_length": "10-15 minutes (1-2 commissions plus story/afterglow; capstones 15-20 minutes) (ASM-006)",
+    "natural_stopping_point": "Commission Complete after every commission; chapter closing card; Final Choice 'Not yet'; Epilogue/return.",
+    "needs_served": [
+      "Curiosity",
+      "Competence / mastery",
+      "Relatedness and self-expression"
+    ]
+  },
+  "classification": {
+    "genre": [
+      "puzzle",
+      "narrative",
+      "adventure"
+    ],
+    "session_model": "level session (one commission per session unit; chapters group 6)",
+    "content_structure": "chapters: 4 chapters x 6 commissions + prologue + finale",
+    "dimension": "2.5D",
+    "camera": [
+      "fixed top-down 3/4 gameplay",
+      "front 3/4 storybook screens",
+      "scripted 2D pushes (reduced-motion aware)"
+    ],
+    "art_style": "2.5D rendered-2D velvet storybook diorama: tactile, luminous, velvet-warm, intricate, hopeful",
+    "representation": "rendered 2D sprites and illustrations on layered 2D planes; no runtime 3D meshes",
+    "interaction": [
+      "tap",
+      "drag",
+      "rotate",
+      "select-and-link",
+      "scroll/list",
+      "narrative choice"
+    ],
+    "narrative": "character-led linear story with one final choice and three endings; 67 short skippable beats",
+    "complexity": "layered",
+    "platforms": [
+      "Android 10+",
+      "iOS 16+",
+      "Windows 10/11",
+      "macOS 12+"
+    ],
+    "input": [
+      "touch",
+      "mouse",
+      "keyboard"
+    ],
+    "business_model": "premium one-time purchase; no ads, IAP, subscriptions or live ops",
+    "production_scale": "small (5-7 person-equivalent; 9-12 months)",
+    "audience": "10+ family-friendly cozy puzzle-and-story players; ESRB E / PEGI 7 target",
+    "team": "product/design, Unity developer, 2D artist/UI, contract audio, QA, producer, legal/privacy as needed",
+    "reuse_options": "No reusable runtime code/art; org unity-publishing-pipeline (CONFIGURE later), game-dev-unity-skills (reference), sibling package tooling pattern (CONFIGURE/adapted)"
+  },
+  "experience_hypothesis": "For cozy puzzle-and-story players aged 10+ and their families who want a calm, meaningful making-game, Jewelry Master — The Crown of Forgotten Stars delivers the feeling of bringing a person's memory back to light with your own hands through the Star-Setting puzzle (seat a gem by cut, turn it to its prong, fuse twin halves, and thread legal emotion pairs from the clasp until the piece wakes) wrapped in a 24-commission mystery, and succeeds if, in a 5-player prototype playtest, at least 4 of 5 understand the goal of the first two commissions unaided, at least 4 of 5 can explain unprompted that a thread is legal only when two emotions match the Story Rule, at least 4 of 5 want to play the next commission, median enjoyment is at least 4/5, median perceived fairness is at least 4/5, and there are zero crashes or P0 blockers.",
+  "one_thing_must_be_fun": "The 'aha' of reading a broken piece and finding the legal Star-Setting — choosing which stone belongs and how the thread can reach every socket — and the click of the piece waking into a memory.",
+  "largest_design_risk": "Rule set (cut + prong + Story Rule + twin/fuse + cracked grooves) could feel like homework rather than tactile craft. RSK-001/RSK-002; validate in Gate 4 prototype and simplify if needed.",
+  "largest_technical_risk": "Consistent 2.5D luminous art and fluid tactile feedback at 60 FPS on low-end phones while keeping the puzzle engine deterministic and testable. RSK-008.",
+  "smallest_prototype": "Unity 6 greybox of 3 commissions: CN-01-01 (Seat/Turn/Thread), CN-01-03 (Twin/Fuse), CN-01-04 (decoy/cracked + Undo/Lift/Reset), real Story Rule/hints/Wake/reveal/save, placeholder assets; 5-player Gate 4 playtest (test-notes.md §5). Current outcome HOLD.",
+  "modules": [
+    {
+      "name": "Game understanding and profile",
+      "status": "ACTIVE",
+      "reason": "Core Gate 1 profile, classification, Experience Hypothesis"
+    },
+    {
+      "name": "Mechanics and interaction",
+      "status": "ACTIVE",
+      "reason": "Core Star-Setting rules, controls, state machine, hints, tutorial"
+    },
+    {
+      "name": "UI and screens",
+      "status": "ACTIVE",
+      "reason": "Core 22-screen specification and 2.5D design system"
+    },
+    {
+      "name": "Player experience",
+      "status": "ACTIVE",
+      "reason": "Always-loaded needs profile and Psych Rationale"
+    },
+    {
+      "name": "Prototype and validation",
+      "status": "ACTIVE",
+      "reason": "Gates 1-6 records; Gate 4 protocol HOLD pending playtest"
+    },
+    {
+      "name": "Reuse audit",
+      "status": "ACTIVE",
+      "reason": "Gate 2 reuse register; tooling/reference reuse only"
+    },
+    {
+      "name": "Technical architecture",
+      "status": "ACTIVE",
+      "reason": "Unity 6 LTS / URP 2D plan, save, budgets, CI"
+    },
+    {
+      "name": "Art and asset pipeline",
+      "status": "ACTIVE",
+      "reason": "2.5D art direction, asset contract, 236 visual outputs"
+    },
+    {
+      "name": "QA and playtesting",
+      "status": "ACTIVE",
+      "reason": "99 test cases, prototype protocol, evidence rules"
+    },
+    {
+      "name": "Accessibility and localization",
+      "status": "ACTIVE",
+      "reason": "Measured contrast, colourblind, sound-off, reduced motion, English launch"
+    },
+    {
+      "name": "Ethics",
+      "status": "ACTIVE",
+      "reason": "Full 34-row EQ-01..21 audit, all PASS at design"
+    },
+    {
+      "name": "Game feel and reward",
+      "status": "ACTIVE",
+      "reason": "6-step colour combo and 24 reward rows"
+    },
+    {
+      "name": "Level and content design",
+      "status": "ACTIVE",
+      "reason": "24 handcrafted commissions, 8 full samples, data validator PASS"
+    },
+    {
+      "name": "Narrative and world",
+      "status": "ACTIVE",
+      "reason": "Premise, cast, 67 beats, 7 letters, 3 endings"
+    },
+    {
+      "name": "Progression and economy",
+      "status": "ACTIVE",
+      "reason": "CUR-01 Stardust, 12 cosmetic restorations, 10,000-run simulator PASS"
+    },
+    {
+      "name": "Simulation and systems",
+      "status": "NOT APPLICABLE",
+      "reason": "Deterministic rule engine only; no autonomous systems, schedules or physics simulation"
+    },
+    {
+      "name": "AI and procedural systems",
+      "status": "NOT APPLICABLE",
+      "reason": "All 24 commissions, boards and story are handcrafted and replay-validated; no procedural generation or adaptive AI"
+    },
+    {
+      "name": "Animation and audio",
+      "status": "ACTIVE",
+      "reason": "110 ANM, 51 SFX bases/101 outputs, 14 MUS, 8 HAP, sound-off and reduced motion"
+    },
+    {
+      "name": "Monetization and live ops",
+      "status": "NOT APPLICABLE",
+      "reason": "Premium one-time purchase; no ads, IAP, subscriptions or live ops"
+    },
+    {
+      "name": "Retention",
+      "status": "NOT APPLICABLE",
+      "reason": "No daily loop, streaks, events or notifications; closure owned by mechanics/game-feel"
+    },
+    {
+      "name": "Analytics and privacy",
+      "status": "ACTIVE",
+      "reason": "25 opt-in default-off events, consent flow, PII-free"
+    },
+    {
+      "name": "Release and legal",
+      "status": "ACTIVE",
+      "reason": "Standard checklist: policy, store, production, privacy, licences, IP, 90-day plan"
+    },
+    {
+      "name": "Asset prompts",
+      "status": "ACTIVE",
+      "reason": "358 generated prompt rows + 112 source-only items; coverage PASS"
+    }
+  ]
+}

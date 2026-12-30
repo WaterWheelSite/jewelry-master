@@ -1,0 +1,44 @@
+{
+  "runs": 10000,
+  "seed": 20261230,
+  "total_reward": 541,
+  "total_cost": 416,
+  "end_surplus": 125,
+  "negative_balance_runs": 0,
+  "soft_lock_runs": 0,
+  "all_items_owned_runs": 10000,
+  "runs_not_owning_all_items": 0,
+  "end_balance_distribution": {
+    "125": 10000
+  },
+  "item_purchase_runs": {
+    "REST-01": 10000,
+    "REST-02": 10000,
+    "REST-03": 10000,
+    "REST-04": 10000,
+    "REST-05": 10000,
+    "REST-06": 10000,
+    "REST-07": 10000,
+    "REST-08": 10000,
+    "REST-09": 10000,
+    "REST-10": 10000,
+    "REST-11": 10000,
+    "REST-12": 10000
+  },
+  "all_items_owned_by_commission": {
+    "20": 10000
+  },
+  "chapter_earned": {
+    "CH-01": 91,
+    "CH-02": 126,
+    "CH-03": 148,
+    "CH-04": 176
+  },
+  "chapter_cost": {
+    "CH-01": 48,
+    "CH-02": 84,
+    "CH-03": 120,
+    "CH-04": 164
+  },
+  "pass": true
+}

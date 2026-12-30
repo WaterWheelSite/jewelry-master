@@ -1,0 +1,294 @@
+{
+  "standard": "WCAG 2.2 AA (text 4.5:1 normal, 3:1 large/essential UI; graphics 3:1)",
+  "measured_on": "2026-12-30",
+  "tool": "tools/check_contrast.py",
+  "pairs": [
+    {
+      "pair": "text_primary on parchment",
+      "foreground": "#2A2238",
+      "background": "#F7EAD3",
+      "kind": "text",
+      "ratio": 12.76,
+      "threshold": 4.5,
+      "pass": true,
+      "use": "Story, body, headings on cards"
+    },
+    {
+      "pair": "text_secondary on parchment",
+      "foreground": "#5A4E67",
+      "background": "#F7EAD3",
+      "kind": "text",
+      "ratio": 6.49,
+      "threshold": 4.5,
+      "pass": true,
+      "use": "Captions, metadata"
+    },
+    {
+      "pair": "text_primary on parchment_deep",
+      "foreground": "#2A2238",
+      "background": "#EADBC0",
+      "kind": "text",
+      "ratio": 11.12,
+      "threshold": 4.5,
+      "pass": true,
+      "use": "Pressed/alternate parchment"
+    },
+    {
+      "pair": "text_on_dark on bg_deep",
+      "foreground": "#FFF7E8",
+      "background": "#17162B",
+      "kind": "text",
+      "ratio": 16.63,
+      "threshold": 4.5,
+      "pass": true,
+      "use": "HUD text on midnight velvet"
+    },
+    {
+      "pair": "text_on_dark on surface_1",
+      "foreground": "#FFF7E8",
+      "background": "#2E294E",
+      "kind": "text",
+      "ratio": 12.78,
+      "threshold": 4.5,
+      "pass": true,
+      "use": "Text on plum panel"
+    },
+    {
+      "pair": "text_on_dark on surface_2",
+      "foreground": "#FFF7E8",
+      "background": "#3A335C",
+      "kind": "text",
+      "ratio": 10.91,
+      "threshold": 4.5,
+      "pass": true,
+      "use": "Text on raised plum"
+    },
+    {
+      "pair": "text_on_dark_secondary on surface_1",
+      "foreground": "#D9CFE8",
+      "background": "#2E294E",
+      "kind": "text",
+      "ratio": 9.1,
+      "threshold": 4.5,
+      "pass": true,
+      "use": "Secondary HUD text"
+    },
+    {
+      "pair": "gold on bg_deep",
+      "foreground": "#F2C14E",
+      "background": "#17162B",
+      "kind": "large",
+      "ratio": 10.55,
+      "threshold": 3.0,
+      "pass": true,
+      "use": "Large brass labels / icons on velvet"
+    },
+    {
+      "pair": "teal on bg_deep",
+      "foreground": "#58B6A8",
+      "background": "#17162B",
+      "kind": "large",
+      "ratio": 7.31,
+      "threshold": 3.0,
+      "pass": true,
+      "use": "Large teal labels on velvet"
+    },
+    {
+      "pair": "focus_ring on bg_deep",
+      "foreground": "#7FD8FF",
+      "background": "#17162B",
+      "kind": "ui",
+      "ratio": 11.1,
+      "threshold": 3.0,
+      "pass": true,
+      "use": "Focus ring on dark"
+    },
+    {
+      "pair": "focus_ring on surface_1",
+      "foreground": "#7FD8FF",
+      "background": "#2E294E",
+      "kind": "ui",
+      "ratio": 8.53,
+      "threshold": 3.0,
+      "pass": true,
+      "use": "Focus ring on panel"
+    },
+    {
+      "pair": "focus_ring on parchment",
+      "foreground": "#2A7FA8",
+      "background": "#F7EAD3",
+      "kind": "ui",
+      "ratio": 3.76,
+      "threshold": 3.0,
+      "pass": true,
+      "use": "Focus ring on parchment"
+    },
+    {
+      "pair": "selected on bg_deep",
+      "foreground": "#FFE08A",
+      "background": "#17162B",
+      "kind": "large",
+      "ratio": 13.73,
+      "threshold": 3.0,
+      "pass": true,
+      "use": "Selected label/outline on dark"
+    },
+    {
+      "pair": "success text on parchment",
+      "foreground": "#2E6B4F",
+      "background": "#F7EAD3",
+      "kind": "text",
+      "ratio": 5.3,
+      "threshold": 4.5,
+      "pass": true,
+      "use": "Success text"
+    },
+    {
+      "pair": "warning text on parchment",
+      "foreground": "#8A5A00",
+      "background": "#F7EAD3",
+      "kind": "text",
+      "ratio": 4.99,
+      "threshold": 4.5,
+      "pass": true,
+      "use": "Warning text"
+    },
+    {
+      "pair": "error text on parchment",
+      "foreground": "#9E2A2B",
+      "background": "#F7EAD3",
+      "kind": "text",
+      "ratio": 6.26,
+      "threshold": 4.5,
+      "pass": true,
+      "use": "Error/helper text"
+    },
+    {
+      "pair": "error text on dark",
+      "foreground": "#FF8A85",
+      "background": "#17162B",
+      "kind": "text",
+      "ratio": 7.78,
+      "threshold": 4.5,
+      "pass": true,
+      "use": "Error text on dark HUD"
+    },
+    {
+      "pair": "disabled text on parchment",
+      "foreground": "#6F6577",
+      "background": "#F7EAD3",
+      "kind": "text",
+      "ratio": 4.64,
+      "threshold": 4.5,
+      "pass": true,
+      "use": "Disabled label (still readable)"
+    },
+    {
+      "pair": "ink on gold button",
+      "foreground": "#2A2238",
+      "background": "#F2C14E",
+      "kind": "text",
+      "ratio": 9.04,
+      "threshold": 4.5,
+      "pass": true,
+      "use": "Primary button label"
+    },
+    {
+      "pair": "ink on teal button",
+      "foreground": "#2A2238",
+      "background": "#58B6A8",
+      "kind": "text",
+      "ratio": 6.26,
+      "threshold": 4.5,
+      "pass": true,
+      "use": "Teal accent button label"
+    },
+    {
+      "pair": "ink on rose",
+      "foreground": "#2A2238",
+      "background": "#E8738A",
+      "kind": "text",
+      "ratio": 5.24,
+      "threshold": 4.5,
+      "pass": true,
+      "use": "Rose accent label"
+    },
+    {
+      "pair": "pressed face text on wood",
+      "foreground": "#2A2238",
+      "background": "#C99A2E",
+      "kind": "text",
+      "ratio": 5.88,
+      "threshold": 4.5,
+      "pass": true,
+      "use": "Pressed brass button label"
+    }
+  ],
+  "gem_glyphs": [
+    {
+      "emotion": "wonder",
+      "gem_colour": "#F6D98A",
+      "glyph_colour": "#2A2238",
+      "ratio": 10.99,
+      "threshold": 3.0,
+      "pass": true,
+      "shape": "four-point star"
+    },
+    {
+      "emotion": "longing",
+      "gem_colour": "#9DB8E8",
+      "glyph_colour": "#2A2238",
+      "ratio": 7.55,
+      "threshold": 3.0,
+      "pass": true,
+      "shape": "crescent"
+    },
+    {
+      "emotion": "courage",
+      "gem_colour": "#E4573D",
+      "glyph_colour": "#FFF9EA",
+      "ratio": 3.49,
+      "threshold": 3.0,
+      "pass": true,
+      "shape": "chevron (cream glyph)"
+    },
+    {
+      "emotion": "sorrow",
+      "gem_colour": "#6E8BE0",
+      "glyph_colour": "#2A2238",
+      "ratio": 4.65,
+      "threshold": 3.0,
+      "pass": true,
+      "shape": "teardrop"
+    },
+    {
+      "emotion": "serenity",
+      "gem_colour": "#6FC49A",
+      "glyph_colour": "#2A2238",
+      "ratio": 7.25,
+      "threshold": 3.0,
+      "pass": true,
+      "shape": "leaf"
+    },
+    {
+      "emotion": "joy",
+      "gem_colour": "#F2A93B",
+      "glyph_colour": "#2A2238",
+      "ratio": 7.59,
+      "threshold": 3.0,
+      "pass": true,
+      "shape": "sun"
+    },
+    {
+      "emotion": "love",
+      "gem_colour": "#FF7A9A",
+      "glyph_colour": "#2A2238",
+      "ratio": 6.14,
+      "threshold": 3.0,
+      "pass": true,
+      "shape": "heart"
+    }
+  ],
+  "failures": [],
+  "pass": true
+}
