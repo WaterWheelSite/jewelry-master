@@ -8,10 +8,10 @@
 |---|---|
 | Game | **Jewelry Master — The Crown of Forgotten Stars** |
 | Genre / theme | Story-driven crafting adventure / fantasy mystery; jewellery, identity, family legacy, ancient secrets |
-| Repository | `https://github.com/WaterWheelSite/jewelry-master` (private; created 2026-12-30; DEC-001) |
+| Repository | `https://github.com/WaterWheelSite/jewelry-master` (public since 2026-12-30 at user request; created private 2026-12-30; DEC-001/DEC-023) |
 | Output root | `C:\Work\Game-dev\jewelry-master\.docs\gameplan\` (absolute; **not** the workspace-root `.docs/gameplan/`, which belongs to Laser Escape and was left untouched — DEC-001/DEC-022) |
 | Preset / mode | **Standard** (ASM-001; default rule; OQ-001) · **one-go**: Checkpoints 1–3 completed in this response with no `"continue"` waits |
-| Package author | Claude (AI assistant), per the user's one-go / no-approval instruction, 2026-12-30 |
+| Package author | AI design assistant, per the user's one-go / no-approval instruction, 2026-12-30 |
 | Source | User brief "Jewelry Master — The Crown of Forgotten Stars" (FACT-USER, 2026-12-30); no other source |
 | Status | Gates 1–3 and 5 complete at **design level**; Gate 4 **`HOLD — awaiting prototype test results`**; Gate 6 **`HOLD — verification pending`**; no Unity project/build/test run/playtest/legal sign-off exists |
 | Master-document rule | This file is the complete single master document for all work finished so far; each section names its owning file. Registers are the source for counts; if this summary and a register disagree, the register wins and this file is rebuilt. |
@@ -236,8 +236,8 @@ Multiplayer/network/social: not requested; no network module exists; not designe
 |---|---|---|
 | Requirements `registers/requirements.md` | **33** (`REQ-001..033`) | Specified; build verification `HOLD` |
 | Assumptions `registers/assumptions.md` | **23** (`ASM-001..023`) | Active — unconfirmed defaults |
-| Decision log `registers/decision-log.md` | **22** (`DEC-001..022`) | Approved 2026-12-30 |
-| Open questions `registers/open-questions.md` | **16** (`OQ-001..016`) | All open; OQ-013 blocks Gate 4; OQ-014/015 block release |
+| Decision log `registers/decision-log.md` | **23** (`DEC-001..023`) | Approved 2026-12-30 |
+| Open questions `registers/open-questions.md` | **16** (`OQ-001..016`) | 15 open, 1 resolved (`OQ-007` repo public); OQ-013 blocks Gate 4; OQ-014/015 block release |
 | Risk register `registers/risk-register.md` | **15** (`RSK-001..015`) | Open, mitigations active |
 | Policy register `registers/policy-register.md` | **12** (`POL-001..012`) | Active; live verification `HOLD` |
 | Ethics Audit `ethics-audit.md` | **34** rows (`ETH-001..034`), EQ-01..21 all covered | All PASS at design, 0 open FIX; build re-audit `HOLD` |
@@ -254,7 +254,7 @@ Multiplayer/network/social: not requested; no network module exists; not designe
 | Assets `data/asset-register.csv` / prompts | **236** visual outputs; **358** generated rows; **112** source-only | Prompt coverage PASS (data); final art `HOLD` |
 | Animation/audio/haptics | **110** ANM (7 sheets + 103 procedural), **51/101** SFX, **14** MUS, **8** HAP | Specified in prompts/docs; production `HOLD` |
 
-**Key open `ASM` (all 23 active):** Standard preset; mobile landscape + desktop; premium one-off; 10+ rating E/PEGI 7; 24 commissions / 7 gems / 3 endings; 10–15 min sessions; no fail/timer/free hints; 2.5D rendered-2D; Star-Setting rule set; difficulty targets; story/cast/endings; English-only; small team 9–12 months; opt-in analytics; art direction; audio direction; Stardust 541/416; performance budgets; accessibility defaults; Unity 6 LTS/URP 2D; mid price/2–4 week soft launch; no voice; linear + one final choice. **Key `OQ`:** OQ-001 preset; 002 platforms; 003 business model; 004 audience; 005 scope/story; 006 art; 007 repo visibility; 008 team/budget; 009 languages; 010 analytics/legal; 011 price/soft launch; 012 audio route/licence; 013 Gate 4 prototype; 014 Gate 6 verification; 015 legal/IP; 016 Unity patch. **Key `RSK`:** 001 core loop not fun; 002 tutorial overload; 003 difficulty spikes; 004 hint trust; 005 narrative pacing; 006 art scope; 007 audio scope; 008 low-end performance; 009 save corruption; 010 policy/store rejection; 011 accessibility defects; 012 economy soft lock; 013 schedule/budget; 014 localization cost; 015 IP/naming. **Key `DEC`:** 001 repo; 002 Standard preset; 003 Star-Setting; 004 no fail/free hints; 005 24 commissions/7 gems; 006 emotion/gem map; 007 2.5D landscape; 008 premium; 009 3 endings; 010 Stardust cosmetic; 011 opt-in analytics; 012 English only; 013 art direction; 014 audio direction; 015 Unity baseline; 016 67 two-line beats; 017 canonical hints/divergence; 018 decoy rule; 019 tooling; 020 generated prompt pack; 021 no external links; 022 isolate workspace package.
+**Key open `ASM` (all 23 active):** Standard preset; mobile landscape + desktop; premium one-off; 10+ rating E/PEGI 7; 24 commissions / 7 gems / 3 endings; 10–15 min sessions; no fail/timer/free hints; 2.5D rendered-2D; Star-Setting rule set; difficulty targets; story/cast/endings; English-only; small team 9–12 months; opt-in analytics; art direction; audio direction; Stardust 541/416; performance budgets; accessibility defaults; Unity 6 LTS/URP 2D; mid price/2–4 week soft launch; no voice; linear + one final choice. **Key `OQ`:** OQ-001 preset; 002 platforms; 003 business model; 004 audience; 005 scope/story; 006 art; 007 repo visibility (resolved — public); 008 team/budget; 009 languages; 010 analytics/legal; 011 price/soft launch; 012 audio route/licence; 013 Gate 4 prototype; 014 Gate 6 verification; 015 legal/IP; 016 Unity patch. **Key `RSK`:** 001 core loop not fun; 002 tutorial overload; 003 difficulty spikes; 004 hint trust; 005 narrative pacing; 006 art scope; 007 audio scope; 008 low-end performance; 009 save corruption; 010 policy/store rejection; 011 accessibility defects; 012 economy soft lock; 013 schedule/budget; 014 localization cost; 015 IP/naming. **Key `DEC`:** 001 repo; 002 Standard preset; 003 Star-Setting; 004 no fail/free hints; 005 24 commissions/7 gems; 006 emotion/gem map; 007 2.5D landscape; 008 premium; 009 3 endings; 010 Stardust cosmetic; 011 opt-in analytics; 012 English only; 013 art direction; 014 audio direction; 015 Unity baseline; 016 67 two-line beats; 017 canonical hints/divergence; 018 decoy rule; 019 tooling; 020 generated prompt pack; 021 no external links; 022 isolate workspace package; 023 public repo after review.
 
 ## 19. Traceability
 
@@ -294,9 +294,9 @@ Multiplayer/network/social: not requested; no network module exists; not designe
 - [x] Tool validation executed: data tools PASS as listed in §15; build-level verification remains `HOLD` (never claimed).
 
 ### 21.3 Open items summary (handoff)
-- **ASM 23 active** (unconfirmed defaults; see `registers/assumptions.md`); **POL 12** active with live verification `HOLD`; **OQ 16 open**; **DEC 22**; **RSK 15 open**; **ETH 34 PASS at design / 0 open FIX**; **TC 99 specified / 0 executed in a build**.
+- **ASM 23 active** (unconfirmed defaults; see `registers/assumptions.md`); **POL 12** active with live verification `HOLD`; **OQ 16 rows (15 open, 1 resolved — OQ-007)**; **DEC 23**; **RSK 15 open**; **ETH 34 PASS at design / 0 open FIX**; **TC 99 specified / 0 executed in a build**.
 - **Exact next actions (owner):**
-  1. Product owner: review/confirm `ASM-001..023` and answer `OQ-001..008` (scope, platforms, business model, audience, art, team); decide whether repo stays private (OQ-007).
+  1. Product owner: review/confirm `ASM-001..023` and answer `OQ-001..008` (scope, platforms, business model, audience, art, team); repository visibility is already resolved (public — OQ-007).
   2. Technical lead + producer: fix exact Unity 6000.3.x patch/package versions (OQ-016); bootstrap `UnityProject/`; wire CI validators + EditMode/PlayMode; adopt/adapt `ORG-PIPE-01` after inspection.
   3. Product + QA: build the 3-commission greybox prototype (C-01, C-03, C-04) and run the 5-player Gate 4 playtest; record actual result (`PASS`/`REVISE`/`HOLD`/`CANCEL`) against `test-notes.md` §5 (OQ-013). **Do not scale content before Gate 4 passes or is revised and re-tested.**
   4. Art + audio leads: produce Batch 1–11 assets from `asset-engine.md` in milestone order (UI/OBJ/JWL Ch1 first), review against `TC-ART-002`, replace all `TEMP-ASSET`s.
@@ -309,7 +309,7 @@ Multiplayer/network/social: not requested; no network module exists; not designe
 **Compliance note.** This master document, together with the owning files it indexes, is the complete **Standard-preset design and implementation plan** for *Jewelry Master — The Crown of Forgotten Stars* at design/data level. All 19 active modules have their required deliverables; the 4 N/A modules have explicit reasons; every generated asset has a prompt; data-level tools pass. **No Unity build, generated art/audio file, automated gameplay test, playtest, device performance run, store submission, legal/IP clearance or human sign-off exists; Gate 4 is `HOLD — awaiting prototype test results` and Gate 6 is `HOLD — verification pending`.** Nothing in this package should be read as a claim of release readiness, measured player response, or guaranteed retention/revenue.
 
 **Output path:** `C:\Work\Game-dev\jewelry-master\` (repo root) → `.docs/gameplan\` (package) and `tools\` (validators).
-**Repository:** `https://github.com/WaterWheelSite/jewelry-master` (private; docs committed/pushed as recorded in `PROGRESS.md`).
+**Repository:** `https://github.com/WaterWheelSite/jewelry-master` (public since 2026-12-30; docs committed/pushed as recorded in `PROGRESS.md`).
 **Folder tree:**
 ```text
 jewelry-master/

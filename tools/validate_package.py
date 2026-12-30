@@ -62,7 +62,7 @@ ok(len(asm) == 23 and len(set(asm)) == 23, f"ASM count expected 23, got {len(asm
 
 dec_md = read("registers/decision-log.md")
 dec = re.findall(r"^\| (DEC-\d{3}) \|", dec_md, re.M)
-ok(len(dec) == 22 and len(set(dec)) == 22, f"DEC count expected 22, got {len(dec)}")
+ok(len(dec) == 23 and len(set(dec)) == 23, f"DEC count expected 23, got {len(dec)}")
 
 oq_md = read("registers/open-questions.md")
 oq = re.findall(r"^\| (OQ-\d{3}) \|", oq_md, re.M)

@@ -82,7 +82,7 @@ RACI summary: Product is **A/R** for design/copy; Tech is **A/R** for engineerin
 
 ### 2.7 Risk register and open items
 - 15 active risks `RSK-001..RSK-015` in `registers/risk-register.md` (core loop, tutorial, difficulty, hint trust, narrative pacing, art scope, audio scope, performance, save, platform policy, accessibility, economy, schedule, localization, IP). Top three for the next milestone: RSK-001 (core loop), RSK-002 (tutorial), RSK-008 (low-end performance).
-- Open questions `OQ-001..016`; DEC-001..022 in `registers/`.
+- Open questions `OQ-001..016` (15 open, 1 resolved: OQ-007 repo visibility public); DEC-001..023 in `registers/`.
 
 ### 2.8 Documentation handoff and sign-off
 | Role | Name | Decision | Date | Exceptions with owner |
@@ -95,7 +95,7 @@ RACI summary: Product is **A/R** for design/copy; Tech is **A/R** for engineerin
 | Producer / business owner | **HOLD — user sign-off required** | Pending | — | OQ-003/011/013/014 |
 | Legal / privacy reviewer | **HOLD — not yet engaged** | Pending | — | OQ-010/015; POL live verification |
 | Accessibility reviewer | **HOLD — not yet engaged** | Pending | — | Build a11y verification |
-| **Package author** | Claude (AI assistant) | Design package completed per user one-go instruction, 2026-12-30 | 2026-12-30 | All human/build/legal sign-offs remain `HOLD` |
+| **Package author** | AI design assistant | Design package completed per user one-go instruction, 2026-12-30 | 2026-12-30 | All human/build/legal sign-offs remain `HOLD` |
 
 ## 3. Store and launch assets
 
@@ -122,7 +122,7 @@ RACI summary: Product is **A/R** for design/copy; Tech is **A/R** for engineerin
 | `app_privacy_url` / `support_url` | URLs (store metadata, outside app) | — | English | Producer + legal | Owner must supply verified URLs before submission (`OQ-015`, `HOLD`) |
 
 ### 3.3 Copy and metadata
-- **Short description (target ≤ 80 characters; verify current limit `POL-001`):** `Restore heirlooms. Set their stones. Bring the stars back.` (57 characters).
+- **Short description (target ≤ 80 characters; verify current limit `POL-001`):** `Restore heirlooms. Set their stones. Bring the stars back.` (58 characters).
 - **Long description (draft; keep claims exact, ~1,300 characters; verify store limits):**
   > *Jewelry Master — The Crown of Forgotten Stars* is a complete, cozy story-driven jewellery-crafting adventure. Play as Lumi, a young apprentice who inherits her mother's tiny workshop in a city where handcrafted jewellery holds people's identities and most precious memories.
   >

@@ -221,7 +221,7 @@ Format: each screen lists layout zones, elements with real asset IDs, states, ac
 | Animations in/out | `ANM-UI-015` 180 ms open/140 ms close; `ANM-PLAY-015` halo loop on board; `ANM-PLAY-016` auto-apply; reduced motion static halo + static card |
 | Sounds | `SFX-UI-005/006`; `SFX-UI-012`; applied action's own SFX |
 | Back behaviour | Back closes the card first; board remains in whatever state it was; Pause not opened on first Back |
-| Edge cases | Board changed while card open? Card stays anchored to current state; stage recomputes; diverged state handled; rapid Next taps debounced 300 ms; 150 % text card grows upward within safe area; no hint after Wake; no cost |
+| Edge cases | If the board changes while the card is open, the card stays anchored to the current state and the stage recomputes; diverged state handled; rapid Next taps debounced 300 ms; 150 % text card grows upward within safe area; no hint after Wake; no cost |
 | Accessibility | Card is a labelled dialog, focus moves to its title/Next hint, focus returns to Hint bulb on close; hint text names the target by socket ID + cut + emotion; reduced motion static; sound-off complete; keyboard shortcuts H/Enter/Back work |
 | Analytics | `ANL-010 hint_opened` (`commission_id`, `stage:"open"`, `assist_offered`), `ANL-011 hint_action_shown` (`stage`), `ANL-012 hint_auto_applied` (`commission_id`, `action_type`) — consent-gated |
 
@@ -579,7 +579,7 @@ The complete asset contract for all **236 visual outputs** is in `data/asset-reg
 | Base / output IDs | Name | Type | Size (px) | States / outputs | Format | Atlas | Source / licence | Notes |
 |---|---|---|---|---|---|---|---|---|
 | `AST-UI-001` | App icon | Store/launcher icon | 1024×1024 | 1 | PNG opaque | n/a | Project-owned original (`LIC-009/010`) | Seven-point crown-arc gem icon, no text |
-| `AST-UI-002` | Title splash / logo | Logo illustration | 1920×1080 | 1 | PNG alpha | UI_Logos | Project-owned | Exact title text is allowed here |
+| `AST-UI-002` | Title splash / logo | Logo illustration | 1920×1080 | 1 | PNG opaque (full-bleed velvet backdrop) | UI_Logos | Project-owned | Exact title text is allowed here |
 | `AST-UI-003` | Parchment panel | 9-slice panel | 512×512 | 1 | PNG alpha | UI_Shared | Project-owned | 9-slice 48 px; story/Atlas cards |
 | `AST-UI-004` | Velvet panel | 9-slice panel | 512×512 | 1 | PNG alpha | UI_Shared | Project-owned | 9-slice 48 px; HUD/toasts |
 | `AST-UI-005` | Popup frame | 9-slice popup | 768×512 | 1 | PNG alpha | UI_Shared | Project-owned | 9-slice 56 px; elevation 2 |
@@ -597,7 +597,13 @@ The complete asset contract for all **236 visual outputs** is in `data/asset-reg
 | `AST-UI-017` | Settings gear | Icon | 192×192 | 1 | PNG alpha | UI_Icons | Project-owned | Cogwheel |
 | `AST-UI-018` | Story rule card frame | 9-slice card | 768×192 | 1 | PNG alpha | UI_Shared | Project-owned | Symbol wells + link motif |
 | `AST-UI-019` | Atlas page frame | Page frame | 512×640 | 1 | PNG alpha | UI_Shared | Project-owned | Portrait page |
-| `AST-UI-020..026` | Emotion symbols: Wonder, Longing, Courage, Sorrow, Serenity, Joy, Love | Symbols | 128×128 each | 7 outputs (1 each) | PNG alpha | UI_Symbols | Project-owned | Shape-coded; ink on parchment token; always visible |
+| `AST-UI-020` | Emotion symbol — Wonder | Symbol | 128×128 | 1 (`default`) | PNG alpha | UI_Symbols | Project-owned | Four-point star; ink on parchment token; always visible |
+| `AST-UI-021` | Emotion symbol — Longing | Symbol | 128×128 | 1 (`default`) | PNG alpha | UI_Symbols | Project-owned | Crescent + dot; always visible |
+| `AST-UI-022` | Emotion symbol — Courage | Symbol | 128×128 | 1 (`default`) | PNG alpha | UI_Symbols | Project-owned | Chevron + ember diamond; always visible |
+| `AST-UI-023` | Emotion symbol — Sorrow | Symbol | 128×128 | 1 (`default`) | PNG alpha | UI_Symbols | Project-owned | Teardrop; always visible |
+| `AST-UI-024` | Emotion symbol — Serenity | Symbol | 128×128 | 1 (`default`) | PNG alpha | UI_Symbols | Project-owned | Leaf; always visible |
+| `AST-UI-025` | Emotion symbol — Joy | Symbol | 128×128 | 1 (`default`) | PNG alpha | UI_Symbols | Project-owned | Sun with rays; always visible |
+| `AST-UI-026` | Emotion symbol — Love | Symbol | 128×128 | 1 (`default`) | PNG alpha | UI_Symbols | Project-owned | Heart with star notch; always visible |
 | `AST-UI-027` | Rotate icon | Icon | 160×160 | 1 | PNG alpha | UI_Icons | Project-owned | 90° clockwise arrow |
 | `AST-UI-028` | Lift icon | Icon | 160×160 | 1 | PNG alpha | UI_Icons | Project-owned | Hand lifting gem |
 | `AST-UI-029` | Thread icon | Icon | 160×160 | 1 | PNG alpha | UI_Icons | Project-owned | Linked gem dots |

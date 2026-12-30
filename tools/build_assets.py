@@ -39,7 +39,7 @@ def add(aid, name, cat, kind, size, fmt, pivot, used, subject, palette, comp, ac
         "id": aid, "base_id": aid.split("-")[0] + "-" + aid.split("-")[1] + "-" + aid.split("-")[2],
         "name": name, "cat": cat, "kind": kind, "size": size, "fmt": fmt, "pivot": pivot, "used": used,
         "subject": subject, "palette": palette, "comp": comp, "accept": accept, "state": state,
-        "neg": neg or NEG_BASE, "bevel": bevel, "slicing": slicing, "import_settings": import_settings,
+        "neg": neg or NEG_BASE, "bevel": bevel, "slicing": slicing,
         "sorting": sorting, "consistency": consistency, "licence": licence, "source": source,
         "import_settings": import_settings or _default_import(cat),
     })
@@ -79,7 +79,7 @@ def state_phrase(state):
 
 
 def ui(base, name, used, subject, palette=P_UI, states=("default",), size="512x192", kind="UI component sprite / PNG with alpha",
-       pivot="centre", comp="", accept="", neg="", bevel="8 px bevel", slicing="", extra_state=None, state_accept=None):
+       pivot="centre", comp="", accept="", neg="", bevel="8 px bevel", slicing="", extra_state=None, state_accept=None, fmt="PNG with alpha"):
     for st in states:
         sid = f"{base}-{st}" if len(states) > 1 or st not in ("default",) else base
         phrase = state_phrase(st)
@@ -89,7 +89,7 @@ def ui(base, name, used, subject, palette=P_UI, states=("default",), size="512x1
         a_acc = accept or f"exact {size} px PNG with alpha; transparent corners; palette matches {P_UI}; 2.5D bevel reads clearly at 50 % scale; no baked text; focus ring is visible on dark and parchment backgrounds."
         if state_accept and st in state_accept:
             a_acc = state_accept[st]
-        add(sid, f"{name} — {st}", "UI", kind, size, "PNG with alpha", pivot, used, f"{subject} {phrase}",
+        add(sid, f"{name} — {st}", "UI", kind, size, fmt, pivot, used, f"{subject} {phrase}",
             palette, a_comp, a_acc, state=st.title(), neg=neg or NEG_NO_TEXT, bevel=bevel, slicing=slicing,
             import_settings="Sprite (2D and UI); Single; filter Bilinear; compression Normal Quality; no mipmaps; PPU 100; atlas UI_Shared" + ("; 9-slice border per slicing" if slicing else ""),
             sorting="UI Canvas layer 1; elevation per component token")
@@ -97,9 +97,9 @@ def ui(base, name, used, subject, palette=P_UI, states=("default",), size="512x1
 
 # ============================================================ UI (67 outputs)
 ui("AST-UI-001", "App icon", "Store, launcher, App Store listing", "App icon: a seven-point brass crown-necklace arc cradling one large luminous opal gem (wonder gold #F6D98A) with six smaller jewel lights (blue #9DB8E8, vermilion #E4573D, sapphire #6E8BE0, jade #6FC49A, amber #F2A93B, rose #FF7A9A) on midnight velvet #17162B; a delicate gold thread forms a subtle 'JM' ribbon curve without lettering.", P_UI,
-   states=("default",), size="1024x1024", kind="App icon / store-ready square illustration", pivot="centre", comp="centred icon filling 84 % of the square, full-bleed midnight velvet background, crisp silhouette readable at 48 px; no text, no rounded-corner mask baked in.", accept="exact 1024x1024 px opaque PNG; seven gem lights and crown arc clearly readable at 48 px; no text; palette tokens exact; no square border.", neg="text, letters, watermark, phone mock-up, rounded-corner mask, extra gems, duplicate crown", slicing="")
+   states=("default",), size="1024x1024", kind="App icon / store-ready square illustration", pivot="centre", comp="centred icon filling 84 % of the square, full-bleed midnight velvet background, crisp silhouette readable at 48 px; no text, no rounded-corner mask baked in.", accept="exact 1024x1024 px opaque PNG; seven gem lights and crown arc clearly readable at 48 px; no text; palette tokens exact; no square border.", neg="text, letters, watermark, phone mock-up, rounded-corner mask, extra gems, duplicate crown", slicing="", fmt="PNG opaque")
 ui("AST-UI-002", "Title splash / logo", "Splash SCR-BOOT-01, menu, store art", "Game title logo: the exact words 'Jewelry Master' in large warm parchment Fraunces-style display serif with brass bevel and ink #2A2238 outline, with the subtitle 'The Crown of Forgotten Stars' below in smaller spaced capitals and a thin brass crown-arc with seven tiny jewel lights above the lettering.", P_UI,
-   states=("default",), size="1920x1080", kind="Title logo / splash illustration", pivot="centre", comp="logo centred in the upper-middle 70 % of a midnight velvet #17162B backdrop with soft vignette and faint constellation dust; clear space 80 px around lettering; exact title text only, no other words.", accept="1920x1080 PNG; title text reads exactly 'Jewelry Master' and 'The Crown of Forgotten Stars'; legible at 480 px wide; no lorem ipsum; palette exact.", neg="misspelled words, extra text, watermark, crowded background, photorealistic jewellery photo", slicing="")
+   states=("default",), size="1920x1080", kind="Title logo / splash illustration", pivot="centre", comp="logo centred in the upper-middle 70 % of a midnight velvet #17162B backdrop with soft vignette and faint constellation dust; clear space 80 px around lettering; exact title text only, no other words.", accept="1920x1080 opaque PNG; title text reads exactly 'Jewelry Master' and 'The Crown of Forgotten Stars'; legible at 480 px wide; no lorem ipsum; palette exact.", neg="misspelled words, extra text, watermark, crowded background, photorealistic jewellery photo", slicing="", fmt="PNG opaque")
 ui("AST-UI-003", "Parchment panel", "All story, Atlas, settings, Atelier panels", "Warm parchment 9-slice panel with deckled paper edge, subtle fibre grain, brass corner studs and a soft inner shadow.", P_UI, size="512x512", comp="flat-on panel filling the canvas; 9-slice border 48 px; blank centre for text/layout; no text.", accept="512x512 PNG alpha; 9-slice border 48 px; corners and edges tile seamlessly; fibre texture subtle; text-safe centre.", slicing="9-slice border 48 px")
 ui("AST-UI-004", "Velvet panel", "Board sidebars, HUD panels, Atelier cards", "Deep plum velvet 9-slice panel with stitched brass-thread border, soft inner shadow and a 6 px bevel edge.", P_VELVET, size="512x512", comp="flat-on panel filling the canvas; 9-slice border 48 px; blank centre; no text.", accept="512x512 PNG alpha; 9-slice 48 px; stitching visible at 100 %, not noisy at 50 %.", slicing="9-slice border 48 px")
 ui("AST-UI-005", "Popup frame", "All modal popups and dialogs", "Elevated popup frame: parchment face inside a plum velvet backing, brass rim, 10 px bevel, and a deeper soft drop shadow than panels.", P_UI, size="768x512", comp="single popup frame centred with transparent outer margin; 9-slice border 56 px; blank interior; no text.", accept="768x512 PNG alpha; 9-slice 56 px; reads as elevation level 2 above panels.", slicing="9-slice border 56 px", bevel="10 px bevel")

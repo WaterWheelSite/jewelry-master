@@ -2,10 +2,10 @@
 
 - Game slug: `jewelry-master`
 - Output root (absolute): `C:\Work\Game-dev\jewelry-master\.docs\gameplan\`
-- Repository: `https://github.com/WaterWheelSite/jewelry-master` (private) — local repo root `C:\Work\Game-dev\jewelry-master`
+- Repository: `https://github.com/WaterWheelSite/jewelry-master` (public since 2026-12-30 at user request; DEC-023) — local repo root `C:\Work\Game-dev\jewelry-master`
 - Preset: **Standard** (ASM-001; default selection rule — unconfirmed OQ-001)
 - Mode: **one-go** (user asked for the design and implementing plan in one run, with no approval questions; Checkpoints 1–3 completed in this run, no `"continue"` waits)
-- Last updated: 2026-12-30 (Gates 1–3/5 complete at design level; Gate 4/6 `HOLD` pending a Unity build/playtest)
+- Last updated: 2026-12-30 (Gates 1–3/5 complete at design level; Gate 4/6 `HOLD` pending a Unity build/playtest; review pass completed and repo made public — DEC-023)
 
 ## Gate checklist
 
@@ -40,8 +40,8 @@ Design baseline is complete for review. The user should confirm `ASM-001..023` a
 |---|---|
 | REQ | 33 (Specified; build verification `HOLD`) |
 | ASM | 23 (all Active — unconfirmed defaults) |
-| OQ | 16 (all open; `OQ-013` blocks Gate 4; `OQ-014/015` block release) |
-| DEC | 22 (`DEC-001..022`) |
+| OQ | 16 rows (15 open, 1 resolved — `OQ-007` repo public; `OQ-013` blocks Gate 4; `OQ-014/015` block release) |
+| DEC | 23 (`DEC-001..023`) |
 | RSK | 15 (`RSK-001..015`, all Open with mitigations active) |
 | POL | 12 (`POL-001..012`; live verification pending `OQ-014/015`) |
 | ETH | 34 rows, all PASS at design, 0 open FIX; build re-audit `HOLD` |
@@ -79,5 +79,5 @@ Design baseline is complete for review. The user should confirm `ASM-001..023` a
 
 ### Validation run log
 - 2026-12-30: `python tools/validate_package.py` → `PASS — 8659 checks across 37 required files`; `PASS — package is internally consistent at design/data level. Build, playtest, legal and release evidence remain HOLD.`
-- Counts at run: REQ 33 · ASM 23 · DEC 22 · OQ 16 · RSK 15 · POL 12 · ETH 34 · DM 24 · TC 99 · SCR 22 · STB 67; commissions 24; Atlas 24; Crown Gems 7; letters 7; twins 64; decoys 68; cracked 80; steps 816; dust 541; visual 236; sheets 7; SFX 51 bases/101 outputs; MUS 14; HAP 8; generated prompts 358; source-only 112; traceability 217; reuse 24; manifest 30; contrast 22+7 pairs.
+- Counts at run: REQ 33 · ASM 23 · DEC 23 · OQ 16 (15 open, 1 resolved) · RSK 15 · POL 12 · ETH 34 · DM 24 · TC 99 · SCR 22 · STB 67; commissions 24; Atlas 24; Crown Gems 7; letters 7; twins 64; decoys 68; cracked 80; steps 816; dust 541; visual 236; sheets 7; SFX 51 bases/101 outputs; MUS 14; HAP 8; generated prompts 358; source-only 112; traceability 217; reuse 24; manifest 30; contrast 22+7 pairs.
 - Environment note: output is read as UTF-8; Windows console code page may show the `·`/`—` characters as `?`/`�` in captured logs, but the files themselves are valid UTF-8 (validator PASS).

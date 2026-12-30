@@ -7,8 +7,8 @@ Every entity ID family used in the package, its owner file and status. Status: *
 |---|---|---|---|---|
 | Requirements | `REQ-001..REQ-033` | 33 | `registers/requirements.md` | Specified |
 | Assumptions | `ASM-001..ASM-023` | 23 | `registers/assumptions.md` | Active (unconfirmed defaults) |
-| Decisions | `DEC-001..DEC-022` | 22 | `registers/decision-log.md` | Approved (2026-12-30) |
-| Open questions | `OQ-001..OQ-016` | 16 | `registers/open-questions.md` | Open |
+| Decisions | `DEC-001..DEC-023` | 23 | `registers/decision-log.md` | Approved (2026-12-30; DEC-023 makes repo public) |
+| Open questions | `OQ-001..OQ-016` | 16 | `registers/open-questions.md` | 15 open, 1 resolved (`OQ-007` repo public) |
 | Risks | `RSK-001..RSK-015` | 15 | `registers/risk-register.md` | Open / mitigation active |
 | Policy | `POL-001..POL-012` | 12 | `registers/policy-register.md` | Active; live verification `HOLD` |
 | Ethics audit | `ETH-001..ETH-034` | 34 | `ethics-audit.md` | PASS at design; build re-audit `HOLD` |
@@ -89,7 +89,7 @@ Every entity ID family used in the package, its owner file and status. Status: *
 | Total source-only assets | 2 fonts + 103 procedural ANM + 6 shots + 1 video | **112** | `asset-engine.md` §0 | Specified |
 
 ## Counts summary (used by validator)
-- Registers: REQ 33 · ASM 23 · DEC 22 · OQ 16 · RSK 15 · POL 12 · ETH 34 · DM 24 · ANL 25 · LIC 12 · REC 24 · DEL 30.
+- Registers: REQ 33 · ASM 23 · DEC 23 · OQ 16 (15 open, 1 resolved) · RSK 15 · POL 12 · ETH 34 · DM 24 · ANL 25 · LIC 12 · REC 24 · DEL 30.
 - Content: CN 24 · ATL 24 · CG 7 · ML 7 · STB 67 · ENDG 3 · ARC 5 · chapters 4 · characters 5 (CHAR) · clients 9 · CUR 1 · REST 12 · UNL 18.
 - Mechanics/UI: MECH 15 · CTRL 18 · OBJ 18 · TUT 12 · SYS 12 · SCR 22 · TC 99.
 - Assets: visual outputs 236 (UI 67, ENV 17, CHAR 33, JWL 48, OBJ 45, REST 12, VFX 12, STORE 2) · ANM 110 (7 sheets, 103 procedural) · SFX bases 51 / outputs 101 · MUS 14 · HAP 8 · generated prompt rows 358 · source-only 112.

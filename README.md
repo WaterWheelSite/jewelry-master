@@ -6,7 +6,7 @@ A cozy, story-driven **2.5D jewellery-crafting puzzle adventure** in which Lumi,
 
 ## Repository contents
 
-This repository holds the complete **Standard-preset game design and implementation plan** under [`.docs/gameplan/`](.docs/gameplan/) plus the Python tooling that generates and validates it under [`tools/`](tools/). It is a design package, **not** a Unity project or playable build yet: no Unity code, generated art/audio files, build, automated gameplay test or playtest exists (Gate 4 and Gate 6 are honestly `HOLD`).
+This **public** repository under the `WaterWheelSite` organization holds the complete **Standard-preset game design and implementation plan** under [`.docs/gameplan/`](.docs/gameplan/) plus the Python tooling that generates and validates it under [`tools/`](tools/). It is a design package, **not** a Unity project or playable build yet: no Unity code, generated art/audio files, build, automated gameplay test or playtest exists (Gate 4 and Gate 6 are honestly `HOLD`).
 
 - **Start here:** [`.docs/gameplan/GAME-DESIGN.md`](.docs/gameplan/GAME-DESIGN.md) — complete master document, register snapshots, traceability summary and final self-check.
 - **Progress & next actions:** [`.docs/gameplan/PROGRESS.md`](.docs/gameplan/PROGRESS.md)
@@ -56,6 +56,7 @@ This repository holds the complete **Standard-preset game design and implementat
 - **Data/package validation:** `verify_commissions.py` **PASS 24/24**; `economy_sim.py` **PASS 10,000 runs**; `check_contrast.py` **PASS 22+7 pairs**; `validate_package.py` **PASS** (8,659 checks across 37 required files; see `PROGRESS.md`).
 - **Prototype result:** `HOLD — awaiting prototype test results` (no prototype build or playtest has been run; OQ-013).
 - **Release readiness:** `HOLD — verification pending` (no Unity build, automated gameplay tests, device performance/soak runs, accessibility certification, store/legal/IP sign-off; OQ-014/OQ-015).
+- **Review pass (2026-12-30):** fixed stale private-visibility wording, a short-description character-count claim, explicit UI inventory rows for all 7 emotion symbols, the `TC-GP-011` traceability link, opaque UI plate formats, leftover drafting wording and author-brand labels; repository made public at the user's request (DEC-023).
 - **Next steps:** confirm assumptions in `.docs/gameplan/registers/assumptions.md` and open questions, bootstrap Unity 6 LTS (confirm exact patch), build the 3-commission greybox prototype (`CN-01-01`, `CN-01-03`, `CN-01-04`) and run the 5-player Gate 4 playtest, then proceed to the M3 vertical slice (Chapter 1) per `release-legal.md` §2.4.
 
 ## Validate / regenerate the package
